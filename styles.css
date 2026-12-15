@@ -1,0 +1,74 @@
+:root {
+  --bg-page: #f1f5f9;
+  --card-bg: #ffffff;
+  --border-subtle: #e2e8f0;
+  --accent-primary: #0f766e;
+  --accent-secondary: #0284c7;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: #0f172a;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+#map {
+  width: 100%;
+  height: 500px;
+  border-radius: 0.75rem;
+  z-index: 1;
+}
+
+@media (min-width: 1280px) {
+  #map {
+    height: 540px;
+  }
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18);
+  padding: 0;
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  min-width: 265px;
+}
+
+.map-legend-box {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid #cbd5e1;
+  border-radius: 0.65rem;
+  padding: 0.65rem 0.8rem;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: #1e293b;
+  max-width: 225px;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
